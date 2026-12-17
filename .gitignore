@@ -1,0 +1,47 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+*/build/
+.cxx/
+.externalNativeBuild/
+dist/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Legacy module paths kept off GitHub. PPlayer now builds the Android app only.
+/app-lite/
+/wear/
+/baselineprofile/
+/remote-config/
+/CHANGELOG.md
+/message.txt
+/.idea/
+/Player3/
+/tools/
+
+# GitHub is used only for source hosting; builds stay local.
+.github/workflows/
+
+# Local release backups (archived APK + restore patch)
+/backups/
+
+hs_err_pid*.log
+
+# Local image-analysis files
+_tmp_random_button.jpg
+shuffle-button-reference.png
+_github-desktop-prompt.png
+_commit-error.png
+current.png
+resolver.png
+resolver2.png
+search.png
+debug.db
+
+# Local agent workspace state
+.workbuddy-ai/
+.reasonix/
